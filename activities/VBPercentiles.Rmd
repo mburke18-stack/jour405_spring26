@@ -37,7 +37,8 @@ team_aces |> mutate(percentile = ntile(total_aces, 100))
 
 Write a couple of sentences that puts Maryland into context with the other teams in the dataset. You can do some Internet research to help with this.
 
-
+Doing some internet research, I have found that 
+its not that important to have a great service aces team, clearly because md was alright, but it was never enough to help win a majority of their games 
 
 When you are done, save your work, switch to GitHub Desktop, then add, commit and push your changes to GitHub and submit the URL of the notebook in ELMS.
 
