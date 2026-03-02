@@ -1,6 +1,6 @@
 ---
 title: "Baltimore County 911 Overdose Calls Analysis"
-author: "YOUR NAME HERE"
+author: "Madeleine Burke"
 ---
 
 ```{r setup, include=FALSE}
@@ -106,6 +106,9 @@ daily_calls <- daily_calls |>
     z_score = (call_count - mean_calls) / sd_calls
   )
 
+(8 - 10.44) / sd_calls
+  )
+
 # Display the data with z-scores
 daily_calls |>
   select(date, call_count, z_score) |>
@@ -208,6 +211,7 @@ ggplot(dow_summary, aes(x = day_of_week, y = avg_calls)) +
 We can also calculate z-scores that account for the day of the week pattern. How would you describe the day with the highest z-score without using the term "z-score"?
 
 ANSWER HERE
+
 
 ```{r day-of-week-z-scores}
 # Calculate day-of-week adjusted z-scores
