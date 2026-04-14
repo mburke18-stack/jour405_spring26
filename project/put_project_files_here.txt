@@ -1,0 +1,18 @@
+# Load your dataset (easiest method)
+df <- read.csv(file.choose())
+
+# Look at the first few rows
+head(df)
+
+# Check structure (very helpful)
+str(df)
+
+# See column names
+colnames(df)
+
+# Summary statistics
+summary(df)
+df <- read.csv("student_mental_health.csv")
+
+head(df)
+summary(df)

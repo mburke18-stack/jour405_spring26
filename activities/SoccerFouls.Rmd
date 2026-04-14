@@ -48,6 +48,24 @@ matches |>
 
 
 ### Task 6: Describe the results of both the correlation calculation and the scatterplot.
-
+The correlation calculation has showered me that the connection between the two is way less than .0, so much so that it's practically 0. If you see a flat line on a scatter plot, like the one we see right above that means there is no correlation between the two factors. 
 
 When you are done, save your work, switch to GitHub Desktop, then add, commit and push your changes to GitHub and submit the URL of the notebook in ELMS.
+
+Don't submit it just yet
+
+### Task 7: chose diff vairable and repeat steps
+
+```{r}
+matches |> summarize(correlation = cor(corners, goal_diff, method="pearson"))
+```
+```{r}
+
+matches |> 
+  ggplot() +
+  geom_point(aes(x=goal_diff, y=corners)) +
+  geom_smooth(aes(x=goal_diff, y=corners), method="lm")
+
+```
+There is a relationship because the closeness to .4 finds that there is a correlation between corners and goal difference. But it's not enough that it is the consequential to the entire game. The scatter plot having a slight increase also displays the same idea for goals in women's soccer. 
+

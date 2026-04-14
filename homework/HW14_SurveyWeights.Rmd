@@ -1,6 +1,6 @@
 ---
 title: "HW11: Education Level and Survey Weighting"
-author: "Your Name Here"
+author: "Madeleine Burke"
 ---
 
 ```{r setup, include=FALSE}
@@ -49,8 +49,7 @@ education_distribution
 
 Why might education levels in survey samples often differ from the general population? What factors might cause certain education groups to be over or underrepresented?
 
-ANSWER HERE
-
+It is possible that the survey did not reach everyone in the population of the group they were polling. This can be a factor to being underrepresented. Groups could also potentially 
 
 ## Task 3: Unweighted Analysis by Education
 
